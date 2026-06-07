@@ -1,8 +1,9 @@
-# REEZA VASTRA 🌺
+# REEZA VASTRA 👗👚
 
-This project was developed by me (Micro-project) for my college Academic program.
+> Clothing E - Commerece Website for Client - Freelance Work ( 2025 - 2026 ).
 
-A minimalist ethnic wear storefront built with React and Vite. The platform features an elegant, editorial-style design tailored for high-quality Indian ethnic wear — from premium kurtis to luxury home accents. It utilizes a custom styling architecture with purely vanilla CSS and implements a highly streamlined, backend-free order flow that automatically builds a cart and redirects customers to Instagram DMs for purchasing. 
+A minimalist ethnic wear storefront built with React and Vite. The platform features an elegant, editorial-style design tailored for high-quality Indian ethnic wear — from premium kurtis to luxury home accents. To showcase Dresses and Products. It utilizes a custom styling architecture with purely vanilla CSS and implements a highly streamlined, backend-free order flow that automatically builds a cart and redirects customers to Instagram DMs for purchasing. 
+
 
 ## 💻 Tech Stack
 
@@ -11,6 +12,8 @@ A minimalist ethnic wear storefront built with React and Vite. The platform feat
 - **Routing:** React Router v6
 - **State Management:** React Context API
 - **Order Flow:** Instagram DM API Integration
+
+  ---
 
 ## ✨ Details
 
@@ -27,8 +30,7 @@ A minimalist ethnic wear storefront built with React and Vite. The platform feat
 - Dynamic cart drawer with real-time updates and size selection
 - High-quality editorial product display and categorized collections
 - Robust image error-handling for bulletproof production deployment
-- Social-commerce checkout via Instagram Direct Messages
-- Zero backend required (Fully static and highly scalable)
+- Social E-commerce checkout via Instagram Direct Messages)
 
 ## 🛠️ Getting Started
 
@@ -43,13 +45,12 @@ npm run dev
 ```
 
 Open `http://localhost:5173` to view the storefront in your browser.
-
+ 
+---
 ## ✨ Deployment
 
-This project is fully Vercel-ready. The build process is optimized to serve static files instantly via global CDNs.
-
-[**Live Demo (Vercel)**](https://reezavastra.vercel.app/)  
-*(Update this link after deploying to Vercel)*
-
+* There will be many more changes in this website in the future. According To Client Necessity.
+* This project is fully Vercel-ready. 
+* https://reezavastra.vercel.app/
 ---
-This project is for demonstration and academic purposes. © 2026 REEZA VASTRA.
+© 2026 Reeza Vastra.All rights reserved.
