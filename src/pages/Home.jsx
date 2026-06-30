@@ -166,12 +166,7 @@ export default function Home() {
             <div className="section-divider" style={{ margin: '16px auto' }} />
           </div>
 
-          <div className="process-grid" style={{
-            display: 'grid',
-            gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))',
-            gap: '40px',
-            textAlign: 'center'
-          }}>
+          <div className="process-grid">
             {/* Step 1 */}
             <div className="process-step">
               <div className="icon-wrapper" style={{
