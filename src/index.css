@@ -843,11 +843,27 @@ h5 {
   left: 0;
   right: 0;
   background: var(--white);
-  padding: 14px 16px;
+  padding: 10px 12px;
   transform: translateY(100%);
   transition: transform 0.3s ease;
   display: flex;
+  align-items: center;
+  justify-content: center;
   gap: 8px;
+}
+
+.product-card-actions button {
+  flex: 1;
+  font-size: 10.5px;
+  padding: 7px 12px;
+  border-radius: 8px;
+  letter-spacing: 0.06em;
+  line-height: 1.2;
+  min-height: 34px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
 }
 
 .product-card:hover .product-card-actions {
@@ -857,16 +873,29 @@ h5 {
 @media(max-width: 768px) {
   .product-card-actions {
     transform: translateY(0);
-    padding: 8px;
-    background: rgba(255, 255, 255, 0.9);
+    padding: 8px 10px;
+    gap: 6px;
+    background: rgba(255, 255, 255, 0.94);
   }
   
   .product-card-actions button {
-    flex: 1;
-    padding: 8px 12px !important;
-    font-size: 10px !important;
-    min-height: 38px;
-    justify-content: center;
+    padding: 6px 10px;
+    font-size: 10px;
+    min-height: 32px;
+    border-radius: 6px;
+  }
+}
+
+@media(max-width: 480px) {
+  .product-card-actions {
+    padding: 6px 8px;
+    gap: 5px;
+  }
+
+  .product-card-actions button {
+    padding: 5px 8px;
+    font-size: 9.5px;
+    min-height: 30px;
   }
 }
 
@@ -1284,16 +1313,18 @@ h5 {
 }
 
 .footer-grid {
-  display: grid;
-  grid-template-columns: 2fr 1fr 1fr;
-  gap: 48px;
-  margin-bottom: 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 32px;
+  margin-bottom: 40px;
 }
 
 @media(max-width:700px) {
   .footer-grid {
-    grid-template-columns: 1fr;
-    gap: 32px;
+    gap: 28px;
+    margin-bottom: 32px;
   }
 }
 
@@ -1301,8 +1332,8 @@ h5 {
   font-size: 13px;
   line-height: 1.8;
   opacity: 0.8;
-  margin: 16px 0 24px;
-  max-width: 280px;
+  margin: 14px auto 20px;
+  max-width: 440px;
 }
 
 .footer-logo {
@@ -1320,6 +1351,7 @@ h5 {
 
 .footer-socials {
   display: flex;
+  justify-content: center;
   gap: 14px;
 }
 
@@ -1335,13 +1367,17 @@ h5 {
   color: var(--accent-light);
 }
 
+.footer-col {
+  text-align: center;
+}
+
 .footer-col h4 {
   font-family: 'Inter', sans-serif;
   font-size: 11px;
   letter-spacing: 0.15em;
   text-transform: uppercase;
   color: var(--accent-light);
-  margin-bottom: 18px;
+  margin-bottom: 16px;
   font-weight: 600;
 }
 
@@ -1349,6 +1385,13 @@ h5 {
   margin-bottom: 10px;
   font-size: 13px;
   opacity: 0.75;
+}
+
+.footer-col .contact-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
 }
 
 .footer-col ul li a:hover {
@@ -1360,10 +1403,11 @@ h5 {
   border-top: 1px solid rgba(255, 255, 255, 0.12);
   padding-top: 24px;
   display: flex;
-  justify-content: space-between;
+  justify-content: center;
   align-items: center;
+  text-align: center;
   flex-wrap: wrap;
-  gap: 12px;
+  gap: 16px;
   font-size: 12px;
   opacity: 0.6;
 }
