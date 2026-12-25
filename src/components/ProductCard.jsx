@@ -21,7 +21,6 @@ export default function ProductCard({ product }) {
         <div className="product-card-actions" onClick={e => e.stopPropagation()}>
           <button
             className="btn-outline"
-            style={{fontSize:'11px',padding:'8px 16px'}}
             onClick={() => { addItem(product, product.sizes?.[0] || 'Free Size') }}
             id={`add-cart-${product.id}`}
           >
@@ -29,7 +28,6 @@ export default function ProductCard({ product }) {
           </button>
           <button
             className="btn-primary"
-            style={{fontSize:'11px',padding:'8px 16px'}}
             onClick={() => navigate(`/product/${product.id}`)}
           >
             View
